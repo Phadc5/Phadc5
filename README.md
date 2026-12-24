@@ -103,6 +103,25 @@ $ meu-jeito
 
 ---
 
+<!-- AUTO:NOVIDADES:INICIO -->
+## 🆕 Últimas atualizações
+
+> 🤖 Esta seção se atualiza sozinha: um robô confere os três projetos de hora em hora e reescreve versões, datas e novidades aqui.
+
+| 🚀 Projeto | 🔢 Versão atual | 📅 Última atualização |
+|---|---|---|
+| **🎬 Golem Studio** | `0.11.0` | 24/12/2026 |
+| **🗣️ Golem TTS** | `0.5.3` | 24/12/2026 |
+| **🤖 Golem Bot** | `v78` | 23/12/2026 |
+
+**O que chegou por último:**
+
+- **🎬 Golem Studio 0.11.0**: Atualizacao unica: texto editavel completo, legenda honesta, letreiro/nome editaveis, alertas TTS moveis, QR Pix, widgets editaveis, soundboard com 36 sons reais, atalhos para tudo
+- **🗣️ Golem TTS 0.5.3**: Correcoes do teste de primeira vez: primeira abertura mais clara e sem travar, package.json da biblioteca do TikTok no pacote e instalacao dela conferida
+<!-- AUTO:NOVIDADES:FIM -->
+
+---
+
 ## 🧰 Ferramentas que eu uso
 
 <div align="center">
