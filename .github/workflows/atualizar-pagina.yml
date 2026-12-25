@@ -21,7 +21,7 @@ jobs:
           #!/usr/bin/env python3
           # Robo de pagina: regenera a secao de novidades a partir do manifesto.
           # Uso: atualizar_pagina.py app   (Studio/TTS, le atualizacao.json local)
-          #      atualizar_pagina.py perfil (le os manifestos publicos dos tres projetos)
+          #      atualizar_pagina.py perfil (le os manifestos publicos dos quatro projetos)
           import json, re, sys, urllib.request
           from datetime import datetime, timezone, timedelta
 
@@ -61,6 +61,7 @@ jobs:
                   ("🎬 Golem Studio", "golem-studio", "atualizacao.json", "version"),
                   ("🗣️ Golem TTS", "golem-tts", "atualizacao.json", "version"),
                   ("🤖 Golem Bot", "golem-bot", "versao.json", "versao"),
+                  ("🔴🟣 Golem Unificado", "golem-unificado", "atualizacao.json", "version"),
               ]
               linhas = ["| 🚀 Projeto | 🔢 Versão atual | 📅 Última atualização |", "|---|---|---|"]
               detalhes = []
@@ -82,7 +83,7 @@ jobs:
               if detalhes:
                   corpo += "\n\n**O que chegou por último:**\n\n" + "\n".join(detalhes)
               return (f"{INICIO}\n## 🆕 Últimas atualizações\n\n"
-                      f"> 🤖 Esta seção se atualiza sozinha: um robô confere os três projetos "
+                      f"> 🤖 Esta seção se atualiza sozinha: um robô confere os quatro projetos "
                       f"de hora em hora e reescreve versões, datas e novidades aqui.\n\n"
                       f"{corpo}\n{FIM}")
 
