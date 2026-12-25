@@ -10,6 +10,7 @@
 
 ![Golem Studio](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPhadc5%2Fgolem-studio%2Fmain%2Fatualizacao.json&query=%24.version&label=%F0%9F%8E%AC%20Golem%20Studio&color=dc2626&style=for-the-badge)
 ![Golem TTS](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPhadc5%2Fgolem-tts%2Fmain%2Fatualizacao.json&query=%24.version&label=%F0%9F%97%A3%EF%B8%8F%20Golem%20TTS&color=7c3aed&style=for-the-badge)
+![Golem Unificado](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPhadc5%2Fgolem-unificado%2Fmain%2Fatualizacao.json&query=%24.version&label=%F0%9F%94%B4%F0%9F%9F%A3%20Golem%20Unificado&color=111827&style=for-the-badge)
 ![Plataforma](https://img.shields.io/badge/plataforma-Windows-16a34a?style=for-the-badge&logo=windows&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord-Pedr%C3%A3o__PH-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
@@ -36,6 +37,7 @@ $ o-que-eu-monto
 → 🎬 Golem Studio   — estúdio de live completo
 → 🗣️ Golem TTS      — chat da Twitch e do TikTok em voz alta
 → 🤖 Golem Bot      — bot do Servidor de Live no Discord
+→ 🔴🟣 Golem Unificado — Studio, TTS e Bot num aplicativo só
 
 $ meu-jeito
 → cada botão faz de verdade o que promete
@@ -49,6 +51,7 @@ $ meu-jeito
 - 🎬 Deixando o **Golem Studio** cada vez mais completo para a live: cenas, fontes editáveis, soundboard e atalhos
 - 🗣️ Cuidando do **Golem TTS** para o chat ser ouvido em voz alta, com voz para cada plataforma
 - 🤖 Mantendo o **Golem Bot** cuidando do Servidor de Live no Discord
+- 🔴🟣 Juntando tudo no **Golem Unificado**: Studio, TTS e Bot num aplicativo só, cada módulo se atualizando separadamente
 - 🔄 Fazendo cada aplicativo **se atualizar sozinho**, sem a pessoa ficar instalando arquivo
 
 ---
@@ -57,23 +60,31 @@ $ meu-jeito
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <h3>🎬 Golem Studio</h3>
       <p><b>O estúdio de live do Golem</b></p>
       <p>Monte, transmita e grave a live num aplicativo só, vermelho, roxo e preto.</p>
       <a href="https://github.com/Phadc5/golem-studio"><img src="https://img.shields.io/badge/ver_o_projeto-dc2626?style=for-the-badge" alt="Ver o Golem Studio"></a>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <h3>🗣️ Golem TTS</h3>
       <p><b>O chat em voz alta</b></p>
       <p>Lê o chat da Twitch e do TikTok em voz alta, com uma voz para cada plataforma.</p>
       <a href="https://github.com/Phadc5/golem-tts"><img src="https://img.shields.io/badge/ver_o_projeto-7c3aed?style=for-the-badge" alt="Ver o Golem TTS"></a>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <h3>🤖 Golem Bot</h3>
       <p><b>O bot do Servidor de Live</b></p>
       <p>Música com fila, boas-vindas, XP, enquete, sorteio e regras no Discord.</p>
       <a href="https://github.com/Phadc5/golem-bot"><img src="https://img.shields.io/badge/ver_o_projeto-111827?style=for-the-badge" alt="Ver o Golem Bot"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <h3>🔴🟣 Golem Unificado</h3>
+      <p><b>Studio, TTS e Bot num aplicativo só</b></p>
+      <p>Os três aplicativos do Golem juntos, sem navegador, cada módulo se atualizando separadamente pelo seu repositório.</p>
+      <a href="https://github.com/Phadc5/golem-unificado"><img src="https://img.shields.io/badge/ver_o_projeto-dc2626?style=for-the-badge" alt="Ver o Golem Unificado"></a>
     </td>
   </tr>
 </table>
@@ -101,24 +112,14 @@ $ meu-jeito
 
 **O bot de Discord do servidor das lives**: música com fila, boas-vindas, XP, enquete, sorteio, regras e promoções de jogos — com a identidade vermelho do Golem.
 
----
+### 🔴🟣 Golem Unificado — tudo num aplicativo só
 
-<!-- AUTO:NOVIDADES:INICIO -->
-## 🆕 Últimas atualizações
+- 🎬🗣️🤖 **Studio, TTS e Bot juntos**, sem apagar os aplicativos separados
+- 🔄 Cada módulo se atualiza separadamente, pelo seu repositório e na sua versão, sem um atrapalhar o outro
+- ⬇️ Módulo faltando aparece como **Instalar** e o aplicativo puxa a versão atual sozinho, conferindo tamanho e SHA-256
+- 🔔 Atualização nova avisa no meio da tela, aplica e reabre sozinho
 
-> 🤖 Esta seção se atualiza sozinha: um robô confere os três projetos de hora em hora e reescreve versões, datas e novidades aqui.
-
-| 🚀 Projeto | 🔢 Versão atual | 📅 Última atualização |
-|---|---|---|
-| **🎬 Golem Studio** | `0.11.0` | 24/12/2026 |
-| **🗣️ Golem TTS** | `0.5.3` | 24/12/2026 |
-| **🤖 Golem Bot** | `v78` | 24/12/2026 |
-
-**O que chegou por último:**
-
-- **🎬 Golem Studio 0.11.0**: Atualizacao unica: texto editavel completo, legenda honesta, letreiro/nome editaveis, alertas TTS moveis, QR Pix, widgets editaveis, soundboard com 36 sons reais, atalhos para tudo
-- **🗣️ Golem TTS 0.5.3**: Correcoes do teste de primeira vez: primeira abertura mais clara e sem travar, package.json da biblioteca do TikTok no pacote e instalacao dela conferida
-<!-- AUTO:NOVIDADES:FIM -->
+<img src="https://raw.githubusercontent.com/Phadc5/golem-unificado/main/imagens/golem-unificado.svg" alt="Golem Unificado" width="920">
 
 ---
 
@@ -171,11 +172,12 @@ $ meu-jeito
 | 🎬 Golem Studio | Automática: o aplicativo percebe a versão nova, avisa na tela e se atualiza sozinho |
 | 🗣️ Golem TTS | Automática: botão de atualizar dentro do aplicativo, sem reinstalar nada |
 | 🤖 Golem Bot | Automática pelo repositório dele |
+| 🔴🟣 Golem Unificado | Automática pelo repositório dele: avisa no meio da tela, aplica e reabre sozinho |
 
 ## 💬 Onde me encontrar
 
 - 💬 **Discord:** Pedrão_PH
-- 🎬 **Os aplicativos:** [Golem Studio](https://github.com/Phadc5/golem-studio) · [Golem TTS](https://github.com/Phadc5/golem-tts) · [Golem Bot](https://github.com/Phadc5/golem-bot)
+- 🎬 **Os aplicativos:** [Golem Studio](https://github.com/Phadc5/golem-studio) · [Golem TTS](https://github.com/Phadc5/golem-tts) · [Golem Bot](https://github.com/Phadc5/golem-bot) · [Golem Unificado](https://github.com/Phadc5/golem-unificado)
 
 ---
 
