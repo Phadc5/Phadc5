@@ -132,7 +132,7 @@ $ meu-jeito
 |---|---|---|
 | **🎬 Golem Studio** | `0.11.0` | 24/12/2026 |
 | **🗣️ Golem TTS** | `0.5.3` | 24/12/2026 |
-| **🤖 Golem Bot** | `v117` | 28/12/2026 |
+| **🤖 Golem Bot** | `v213` | 31/12/2026 |
 | **🔴🟣 Golem Unificado** | `0.5.12` | 24/12/2026 |
 
 **O que chegou por último:**
